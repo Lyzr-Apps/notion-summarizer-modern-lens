@@ -1,0 +1,48 @@
+{
+  "agent_name": "Notion Summarizer Agent",
+  "agent_id": "698dada318710d9bfc49aacc",
+  "description": "Connects to Notion workspace, fetches page content, and generates structured summaries with main topics, key points, and action items",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "summaries": [
+        {
+          "pageTitle": "string",
+          "pageId": "string",
+          "mainTopics": [
+            "string"
+          ],
+          "keyPoints": [
+            "string"
+          ],
+          "actionItems": [
+            "string"
+          ],
+          "timestamp": "string"
+        }
+      ]
+    }
+  },
+  "example_response": {
+    "result": {
+      "summaries": [
+        {
+          "pageTitle": "The exact title of the Notion page",
+          "pageId": "The unique Notion page identifier",
+          "mainTopics": [
+            "sample string"
+          ],
+          "keyPoints": [
+            "sample string"
+          ],
+          "actionItems": [
+            "sample string"
+          ],
+          "timestamp": "ISO 8601 timestamp when the summary was generated"
+        }
+      ]
+    }
+  }
+}

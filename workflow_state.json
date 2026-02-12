@@ -1,0 +1,34 @@
+{
+  "workflow": {
+    "name": "Notion Page Summarizer",
+    "description": "Single agent workflow that connects to Notion workspace, fetches page content, and generates structured summaries with main topics, key points, and action items",
+    "pattern": "single_agent",
+    "created_at": "2026-02-12"
+  },
+  "agents": [
+    {
+      "agent_id": "698dada318710d9bfc49aacc",
+      "name": "Notion Summarizer Agent",
+      "type": "text",
+      "role": "Expert Notion Content Analyst and Summarization Specialist",
+      "provider": "openai",
+      "model": "gpt-4o",
+      "temperature": 0.3,
+      "top_p": 1,
+      "integrations": [
+        {
+          "tool_name": "notion",
+          "tool_source": "composio",
+          "actions": [
+            "NOTION_SEARCH_NOTION_PAGE",
+            "NOTION_FETCH_DATA",
+            "NOTION_FETCH_BLOCK_CONTENTS"
+          ]
+        }
+      ],
+      "response_schema_file": "response_schemas/notion_summarizer_agent_response.json"
+    }
+  ],
+  "knowledge_bases": [],
+  "schedules": []
+}
